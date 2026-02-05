@@ -1,0 +1,232 @@
+<html>
+<head>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #333;
+        }
+
+        .thehoso {
+            background: white;
+            width: 90%;
+            max-width: 800px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            margin: 20px;
+        }
+
+        .dautrang {
+            background-color: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .dautrang h1 {
+            margin: 10px 0 5px;
+            color: #2d3748;
+        }
+
+        .dautrang p {
+            color: #718096;
+            margin: 0;
+            font-weight: 300;
+        }
+        .anhdaidien {
+            width: 120px;
+            height: 120px;
+            background-color: #ddd;
+            border-radius: 50%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            color: #fff;
+            background-image: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+            border: 4px solid white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .anhdaidien img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: 28% 15%; 
+}
+        .noidung {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+        .tieudemuc {
+            font-size: 1.2rem;
+            color: #4a5568;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .danhsachthongtin {
+            list-style: none;
+            padding: 0;
+        }
+
+        .danhsachthongtin li {
+            padding: 8px 0;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .nhanten {
+            font-weight: 600;
+            color: #718096;
+        }
+
+        .khungthegan {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .thegan {
+            background-color: #ebf8ff;
+            color: #3182ce;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: transform 0.2s;
+        }
+
+        .thegan:hover {
+            transform: translateY(-2px);
+            background-color: #3182ce;
+            color: white;
+        }
+
+        .chantrang {
+            text-align: center;
+            padding: 20px;
+            background: #f7fafc;
+            font-size: 0.8rem;
+            color: #a0aec0;
+        }
+.khunglienketmxh {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.lienketmxh {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+.lienketmxh.facebook {
+    color: #1877F2;
+    background-color: #e7f3ff;
+}
+
+.lienketmxh.instagram {
+    color: #E4405F;
+    background-color: #fdf0f2;
+}
+.lienketmxh:hover {
+    transform: translateX(10px); /* Nhích sang phải một chút */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.lienketmxh.facebook:hover {
+    background-color: #1877F2;
+    color: white;
+}
+
+.lienketmxh.instagram:hover {
+    background-image: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    color: white;
+}
+.toimau .lienketmxh {
+    border-color: #4a5568;
+}
+.lienketmxh img {
+    width: 24px; 
+    height: 24px;
+    object-fit: contain;}
+    </style>
+</head>
+<body>
+
+    <div class="thehoso">
+        <div class="dautrang">
+            <div class="anhdaidien">
+                <img src="hẹhej.jpg" alt="🐧😁😁😁" >
+            </div>
+            <h1>Xin chào, mình là Nguyễn Xuân Việt</h1> 
+            <p>Học sinh THPT & Yêu Cô Thảo</p>
+        </div>
+
+        <div class="noidung">
+            <div class="thongtincanhan">
+                <div class="tieudemuc">📄 Thông tin cá nhân</div>
+                <ul class="danhsachthongtin">
+                    <li><span class="nhanten">Tuổi</span> <span>18 Tuổi</span></li>
+                    <li><span class="nhanten">Sinh nhật</span> <span>15/01/2008</span></li>
+                    <li><span class="nhanten">Chiều cao</span> <span>1m60</span></li>
+                    <li><span class="nhanten">Cân nặng</span> <span>49kg</span></li>
+                    <li><span class="nhanten">Tình trạng</span> <span>Độc thân</span></li>
+                    <li><span class="nhanten">Tôn giáo</span> <span>Thiên Chúa giáo</span></li>
+                </ul>
+            </div>
+
+            <div class="chitiet">
+                <div class="tieudemuc">😊 Tính cách</div>
+                <div class="khungthegan" style="margin-bottom: 20px;">
+                    <span class="thegan">Thân thiện</span>
+                    <span class="thegan">Hài hước</span>
+                    <span class="thegan">Hòa đồng</span>
+                </div>
+
+                <div class="tieudemuc">⚡🐥 Kỹ năng</div>
+                <div class="khungthegan" style="margin-bottom: 20px;">
+                    <span class="thegan">Giao tiếp tốt</span>
+                    <span class="thegan">Lập trình (Coding)</span>
+                    <span class="thegan">Nấu ăn siêu ngon</span>
+                </div>
+
+                <div class="tieudemuc">🧮 Sở thích</div>
+                <div class="khungthegan">
+                    <span class="thegan">Toán học</span>
+                </div>
+            </div>
+            <div class="tieudemuc">😎Biết thêm về tớ</div>
+<div class="khunglienketmxh">
+    <a href="https://www.facebook.com/viet.nguyen.527766" target="_blank" class="lienketmxh facebook"><img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="eeeeeeee"> Việt Nguyễn(facebook)</a>
+    <a href="https://www.instagram.com/xviet.1501?fbclid=IwY2xjawPxjDlleHRuA2FlbQIxMABicmlkETFxV2lVaHd3OUprSDM0WU9Dc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvF-XL-98jR1bMVcfPz4TbjYIHmH6yVBYUpvKRDY_UxEBmNV4rhUHqcFx7TS_aem_z-DV8cLXSp-IAYejWvbCfA" target="_blank" class="lienketmxh instagram"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="eeeeeee"> Việt Nguyễn(Instagram)</a>
+</div>
+        </div>
+        <div class="chantrang">
+            &copy; VITCV 😁🐧
+        </div>
+    </div>
+</body>
+</html>
